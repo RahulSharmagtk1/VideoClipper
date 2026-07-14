@@ -1,0 +1,89 @@
+# ── Python ────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+
+# ── Virtual environment ───────────────────────────
+venv/
+env/
+.venv/
+ENV/
+
+# ── Videos & media (too large for git) ───────────
+input_videos/
+output_clips/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.webm
+*.m4v
+*.mp3
+*.wav
+*.aac
+
+# ── Thumbnails & images output ────────────────────
+thumbnails/
+*.jpg
+*.jpeg
+*.png
+*.gif
+# Keep placeholder files
+!assets/*.png
+!assets/*.jpg
+
+# ── AI model weights (too large for git) ─────────
+models/
+*.pth
+*.bin
+*.onnx
+*.safetensors
+
+# ── Subtitle temp files ───────────────────────────
+*.srt
+*.ass
+*.vtt
+*_subs.ass
+
+# ── Streamlit ─────────────────────────────────────
+.streamlit/
+
+# ── Environment & secrets ─────────────────────────
+.env
+.env.local
+*.env
+
+# ── OS files ──────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# ── IDE files ─────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
+*.sublime-project
+*.sublime-workspace
+
+# ── Logs ──────────────────────────────────────────
+*.log
+logs/
+
+# ── Temp files ────────────────────────────────────
+*.tmp
+*.temp
+*_raw.mp4
+*_raw_frame.jpg
+*_platform.mp4
+temp/
+tmp/
+
+# ── Distribution ──────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
